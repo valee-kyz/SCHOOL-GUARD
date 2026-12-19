@@ -1,0 +1,5 @@
+# The API function verifies Supabase user tokens itself so that public
+# endpoints (school registration, options preflight) can be reached without a
+# Supabase gateway JWT check.
+[functions.api]
+verify_jwt = false
